@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deepak S | Java Full Stack Developer</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link
+  rel="stylesheet"
+  href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <div class="logo">
+    <img id="logo" src="assets/images/logo-dark.png" alt="Deepak S Logo">
+</div>
+
+        <div class="nav-right">
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <button id="themeToggle">🌙</button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<main>
+
+<section id="home" class="hero">
+
+    <div class="container hero-container" data-aos="fade-up">
+
+        <div class="hero-text">
+
+            <p class="hero-greeting">
+                Hello, I'm
+            </p>
+
+            <h1>
+                Deepak S
+            </h1>
+
+            <h2>
+
+                <span id="typing"></span>
+
+            </h2>
+
+            <p class="description">
+
+                <p class="description">
+    Turning ideas into interactive and responsive web applications with clean code
+    and modern technologies. Passionate about learning, building practical solutions,
+    and growing as a Java Full Stack Developer.
+</p>
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-btn">
+                    View Projects
+                </a>
+
+                <a href="assets/resume/resume.pdf"
+                   class="secondary-btn"
+                   download="Deepak_S_Resume.pdf">
+
+                    Download Resume
+
+                </a>
+
+            </div>
+            
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="assets/images/profile.jpg"
+                alt="Deepak S"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+        <section id="about" class="about" data-aos="fade-right">
+
+        <div class="container"></div>
+
+        <h2 class="section-title">
+            About Me
+        </h2>
+
+        <!-- ===========================
+             MAIN ABOUT VIEW
+        ============================ -->
+
+        <div id="aboutMain" class="about-view active">
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>
+                        Aspiring Java Full Stack Developer
+                    </h3>
+
+                    <p>
+                        I'm Deepak S, currently pursuing
+                        B.E. Computer Science and Engineering.
+
+                        I enjoy developing web applications
+                        using Java, Spring Boot, MySQL,
+                        HTML, CSS and JavaScript.
+
+                        My goal is to become a skilled
+                        Full Stack Developer and contribute
+                        to real-world software projects.
+                    </p>
+
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="info-card" data-target="educationView" data-aos="zoom-in" data-aos-delay="100">
+                        <h3>🎓 Education</h3>
+                        <p>B.E CSE</p>
+                    </div>
+
+                    <div class="info-card" data-target="projectsView" data-aos="zoom-in" data-aos-delay="200">
+                        <h3>🗁 Projects</h3>
+                        <p>3+ Projects</p>
+                    </div>
+
+                    <div class="info-card" data-target="skillsView" data-aos="zoom-in" data-aos-delay="300">
+                        <h3> [<\>] Skills</h3>
+                        <p>9+ Technologies</p>
+                    </div>
+
+                    <div class="info-card" data-target="certificatesView" data-aos="zoom-in" data-aos-delay="400">
+                        <h3>📄 Certificates</h3>
+                        <p>Java Full Stack</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ===========================
+             EDUCATION VIEW
+        ============================ -->
+
+        <div id="educationView" class="about-view">
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>
+                        🎓 Education
+                    </h3>
+
+                    <p>
+
+                        I am currently pursuing a Bachelor of Engineering
+                        in Computer Science and Engineering at
+                        KPR Institute of Engineering and Technology.
+
+                        My academic journey has strengthened my knowledge 
+                        in programming, software development, databases,
+                        and modern web technologies while encouraging me
+                        to build practical, real-world projects. 
+
+                    </p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <h3>Education Details</h3>
+
+                    <p><strong> Degree :</strong> Bachelor of Engineering</p>
+
+                    <p><strong> Branch :</strong> Computer Science and Engineering</p>
+
+                    <p><strong> College :</strong> KPR Institute of Engineering and Technology</p>
+
+                    <p><strong> Location :</strong> Coimbatore, Tamil Nadu</p>
+
+                    <p><strong> Duration :</strong> 2024 – 2028</p>
+
+                    <p><strong> CGPA :</strong> 7.6</p>
+
+                    <button class="back-btn">
+                        ← Back
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ===========================
+             PROJECTS VIEW
+        ============================ -->
+
+        <div id="projectsView" class="about-view">
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>
+                        💻 Projects
+                    </h3>
+
+                    <p>
+
+                        I enjoy transforming ideas into practical software
+                        solutions that solve real-world problems.
+
+                        Each project has enhanced my understanding of 
+                        Java Full Stack Development, REST APIs,
+                        database design, responsive web development,
+                        and clean coding practices. 
+
+                    </p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <h3>Projects</h3>
+
+                    <p><strong>Total Projects :</strong> 3+</p>
+
+                    <p><strong>Major Project :</strong> Student Management System</p>
+
+                    <p><strong>Project :</strong> Personal Portfolio Website</p>
+
+                    <p><strong>Mini Project :</strong> BMI Calculator</p>
+
+                    <p><strong>Tech Stack :</strong> Java, Spring Boot, MySQL, HTML, CSS, JavaScript</p>
+
+                    <button class="back-btn">
+                        ← Back
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ===========================
+             SKILLS VIEW
+        ============================ -->
+
+        <div id="skillsView" class="about-view">
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>
+                        🛠 Skills
+                    </h3>
+
+                    <p>
+
+                        I continuously improve my technical skills
+                        by building projects and learning
+                        modern technologies.
+
+                        My primary focus is Java Full Stack Development, 
+                        along with database management, frontend
+                        development, version control, and problem solving.  
+                    </p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <h3>Technical Skills</h3>
+
+                    <p><strong> Backend :</strong> Java, Spring Boot</p>
+
+                    <p><strong> Frontend :</strong> HTML, CSS, JavaScript</p>
+
+                    <p><strong> Database :</strong> MySQL</p>
+
+                    <p><strong> Version Control :</strong> Git & GitHub</p>
+
+                    <p><strong> Tools :</strong> VS Code, Maven, Postman</p>
+
+                    <button class="back-btn">
+                        ← Back
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ===========================
+             CERTIFICATES VIEW
+        ============================ -->
+
+        <div id="certificatesView" class="about-view">
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>
+                        📄 Certificates
+                    </h3>
+
+                    <p>
+
+                        I believe continuous learning
+                        is essential for becoming
+                        a successful software developer.
+
+                        Every certification reflects my commitment 
+                        to improving my technical knowledge and
+                        staying updated with modern technologies.                    
+
+                    </p>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <h3>Certificates</h3>
+
+                    <p><strong>📄 Java Full Stack Development</strong></p>
+
+                    <p>
+                        Completed Hands-on training in Java,
+                        Spring Boot,
+                        MySQL,
+                        HTML,
+                        CSS
+                        and JavaScript.
+                    </p>
+
+                    <hr>
+
+                    <p><strong>🎨 UI/UX Design Internship</strong></p>
+
+                    <p>
+                        Completed internship focused on
+                        UI Design,
+                        UX Principles
+                        and Responsive Design.
+                    </p>
+
+                    <button class="back-btn">
+                        ← Back
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="skills" class="skills">
+
+    <div class="container">
+
+        <h2 class="section-title">My Tech Stack</h2>
+
+        <div class="tech-grid">
+
+            <div class="tech-card">
+                <div class="tech-header">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                    <span>90%</span>
+                </div>
+
+                <h3>Java</h3>
+
+                <div class="progress-bar">
+                    <div class="progress java"></div>
+                </div>
+
+                <p>Backend Development</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-header">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot">
+                    <span>85%</span>
+                </div>
+
+                <h3>Spring Boot</h3>
+
+                <div class="progress-bar">
+                    <div class="progress spring"></div>
+                </div>
+
+                <p>REST API Development</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-header">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                    <span>80%</span>
+                </div>
+
+                <h3>MySQL</h3>
+
+                <div class="progress-bar">
+                    <div class="progress mysql"></div>
+                </div>
+
+                <p>Database Management</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-header">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                    <span>90%</span>
+                </div>
+
+                <h3>HTML5</h3>
+
+                <div class="progress-bar">
+                    <div class="progress html"></div>
+                </div>
+
+                <p>Semantic Web</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-header">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                    <span>85%</span>
+                </div>
+
+                <h3>CSS3</h3>
+
+                <div class="progress-bar">
+                    <div class="progress css"></div>
+                </div>
+
+                <p>Responsive Design</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-header">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                    <span>75%</span>
+                </div>
+
+                <h3>JavaScript</h3>
+
+                <div class="progress-bar">
+                    <div class="progress javascript"></div>
+                </div>
+
+                <p>Interactive Websites</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="projects" class="projects">
+
+    <div class="container" data-aos="flip-left">
+
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+
+            <div class="project-card">
+
+                <div class="project-image">
+                    <h3>Student Management System</h3>
+                </div>
+
+                <div class="project-content">
+
+                    <p>
+                        A full-stack CRUD application built using Java,
+                        Spring Boot, MySQL and REST APIs for managing
+                        student records.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>MySQL</span>
+                        <span>REST API</span>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="https://github.com/kmsenthildeepak/student-management-system"
+   class="primary-btn"
+   target="_blank">
+   GitHub
+</a>
+
+                        <a href="https://YOUR-LIVE-LINK"
+   class="secondary-btn"
+   target="_blank">
+   Live Demo
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 2 -->
+
+            <div class="project-card" data-aos="flip-left">
+
+                <div class="project-image">
+                    <h3>Personal Portfolio</h3>
+                </div>
+
+                <div class="project-content">
+
+                    <p>
+                        A responsive portfolio website built using
+                        HTML, CSS and JavaScript to showcase my
+                        projects, skills and achievements.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="https://github.com/kmsenthildeepak/Deepak-portfolio.git"
+   class="primary-btn"
+   target="_blank">
+   GitHub
+</a>
+
+                        <a href="https://YOUR-LIVE-LINK"
+   class="secondary-btn"
+   target="_blank">
+   Live Demo
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="contact" class="contact">
+
+    <div class="container" data-aos="fade-up">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Let's Connect</h3>
+
+                <p>
+                    I'm always open to internship opportunities,
+                    freelance work, and collaboration on exciting projects.
+                </p>
+
+                <div class="contact-item">
+                    <strong>Email:</strong>
+                    <p>your@email.com</p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Phone:</strong>
+                    <p>+91 XXXXX XXXXX</p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Location:</strong>
+                    <p>India</p>
+                </div>
+
+            </div>
+
+            <form class="contact-form">
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button class="primary-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+<footer>
+
+    <div class="container footer-container">
+
+        <h3>Deepak S</h3>
+
+        <p>
+            Thank you for visiting my portfolio.
+            Let's build something amazing together!
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">LinkedIn</a>
+
+            <a href="#">Email</a>
+
+        </div>
+
+        <p class="copyright">
+
+            © 2026 Deepak S | Built with HTML, CSS & JavaScript
+
+        </p>
+
+    </div>
+
+</footer>
+
+<button id="topBtn">
+
+    ↑
+
+</button>
+
+    </main>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
