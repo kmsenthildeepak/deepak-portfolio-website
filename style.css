@@ -1339,3 +1339,278 @@ footer{
     }
 
 }
+/* ==========================================
+   NAVBAR SEPARATOR
+========================================== */
+
+header {
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+/* ==========================================
+   PROJECT TECHNOLOGY TAGS - LIGHT MODE
+========================================== */
+
+body.light-mode .project-tech span {
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #3B82F6;
+}
+
+/* ==========================================
+   CONTACT FORM STATUS
+========================================== */
+
+.form-status {
+
+    margin-top: 18px;
+
+    padding: 0;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    text-align: center;
+
+    opacity: 0;
+
+    transform: translateY(-8px) scale(.98);
+
+    max-height: 0;
+
+    overflow: hidden;
+
+    transition:
+        opacity .35s ease,
+        transform .35s ease,
+        max-height .35s ease,
+        padding .35s ease;
+
+}
+
+
+/* SUCCESS */
+
+.form-status.success {
+
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+    max-height: 80px;
+
+    padding: 13px 18px;
+
+    background: rgba(34,197,94,.10);
+
+    color: #16A34A;
+
+    border: 1px solid rgba(34,197,94,.35);
+
+}
+
+
+/* ERROR */
+
+.form-status.error {
+
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+    max-height: 80px;
+
+    padding: 13px 18px;
+
+    background: rgba(239,68,68,.10);
+
+    color: #DC2626;
+
+    border: 1px solid rgba(239,68,68,.35);
+
+}
+
+
+/* SENDING */
+
+.form-status.sending {
+
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+    max-height: 80px;
+
+    padding: 13px 18px;
+
+    background: rgba(59,130,246,.10);
+
+    color: #2563EB;
+
+    border: 1px solid rgba(59,130,246,.30);
+
+}
+
+
+/* ==========================================
+   SEND BUTTON LOADING
+========================================== */
+
+#sendMessageBtn.loading {
+
+    opacity: .75;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+}
+
+
+/* ==========================================
+   SUCCESS CHECK ANIMATION
+========================================== */
+
+.success-icon {
+
+    display: inline-block;
+
+    margin-right: 6px;
+
+    animation: successPop .4s ease;
+
+}
+
+
+@keyframes successPop {
+
+    0% {
+
+        transform: scale(0);
+
+        opacity: 0;
+
+    }
+
+    70% {
+
+        transform: scale(1.25);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* ==========================================
+   ERROR ICON ANIMATION
+========================================== */
+
+.error-icon {
+
+    display: inline-block;
+
+    margin-right: 6px;
+
+    animation: errorShake .4s ease;
+
+}
+
+
+@keyframes errorShake {
+
+    0%,
+    100% {
+
+        transform: translateX(0);
+
+    }
+
+    25% {
+
+        transform: translateX(-5px);
+
+    }
+
+    50% {
+
+        transform: translateX(5px);
+
+    }
+
+    75% {
+
+        transform: translateX(-3px);
+
+    }
+
+}
+
+/* ==========================================
+   FOOTER SOCIAL LINKS
+========================================== */
+
+.footer-social {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin: 25px 0;
+
+}
+
+
+.footer-social a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px 20px;
+
+    border: 1px solid var(--primary-color);
+
+    border-radius: 8px;
+
+    color: var(--primary-color);
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: all .3s ease;
+
+}
+
+
+.footer-social a:hover {
+
+    background: var(--primary-color);
+
+    color: white;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 8px 20px rgba(59,130,246,.3);
+
+}

@@ -242,3 +242,137 @@ backButtons.forEach(button => {
     });
 
 });
+
+/* ==========================================
+   CONTACT FORM - FORMSPREE
+========================================== */
+
+const contactForm = document.getElementById("contactForm");
+
+const sendMessageBtn = document.getElementById("sendMessageBtn");
+
+const sendButtonText = document.getElementById("sendButtonText");
+
+const formStatus = document.getElementById("formStatus");
+
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", async function (e) {
+
+        e.preventDefault();
+
+
+        /* Prevent multiple submissions */
+
+        if (sendMessageBtn.classList.contains("loading")) {
+
+            return;
+
+        }
+
+
+        /* Show sending state */
+
+        sendMessageBtn.classList.add("loading");
+
+        sendMessageBtn.disabled = true;
+
+        sendButtonText.textContent = "Sending...";
+
+
+        formStatus.className = "form-status sending";
+
+        formStatus.textContent = "Sending your message...";
+
+
+        const formData = new FormData(contactForm);
+
+
+        try {
+
+            const response = await fetch(
+                contactForm.action,
+                {
+                    method: "POST",
+                    body: formData,
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                }
+            );
+
+
+            if (response.ok) {
+
+                /* Success */
+
+                formStatus.className = "form-status success";
+
+                formStatus.innerHTML =
+                    '<span class="success-icon">✓</span>' +
+                    'Message sent successfully!';
+
+
+                sendButtonText.textContent = "Message Sent ✓";
+
+
+                /* Clear form */
+
+                contactForm.reset();
+
+
+                /* Restore button after animation */
+
+                setTimeout(() => {
+
+                    sendMessageBtn.classList.remove("loading");
+
+                    sendMessageBtn.disabled = false;
+
+                    sendButtonText.textContent = "Send Message";
+
+                }, 2500);
+
+
+                /* Hide success message */
+
+                setTimeout(() => {
+
+                    formStatus.className = "form-status";
+
+                    formStatus.textContent = "";
+
+                }, 5000);
+
+
+            } else {
+
+                throw new Error("Form submission failed");
+
+            }
+
+
+        } catch (error) {
+
+            /* Error */
+
+            formStatus.className = "form-status error";
+
+            formStatus.innerHTML =
+                '<span class="error-icon">✕</span>' +
+                'Unable to send your message. Please try again.';
+
+
+            sendButtonText.textContent = "Try Again";
+
+
+            sendMessageBtn.classList.remove("loading");
+
+            sendMessageBtn.disabled = false;
+
+        }
+
+    });
+
+}

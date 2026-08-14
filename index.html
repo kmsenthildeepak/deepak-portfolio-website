@@ -14,15 +14,25 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- AOS Animation -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+    >
+
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
 
     <!-- CSS -->
-    <link
-  rel="stylesheet"
-  href="https://unpkg.com/aos@2.3.4/dist/aos.css"
-/>
-
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
@@ -652,31 +662,49 @@
 
             </div>
 
-            <form class="contact-form">
+            <form
+    class="contact-form"
+    id="contactForm"
+    action="https://formspree.io/f/mrpzllly"
+    method="POST"
+>
 
-                <input
-                    type="text"
-                    placeholder="Your Name"
-                    required
-                >
+    <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        required
+    >
 
-                <input
-                    type="email"
-                    placeholder="Your Email"
-                    required
-                >
+    <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required
+    >
 
-                <textarea
-                    rows="6"
-                    placeholder="Your Message"
-                    required
-                ></textarea>
+    <textarea
+        name="message"
+        rows="6"
+        placeholder="Your Message"
+        required
+    ></textarea>
 
-                <button class="primary-btn">
-                    Send Message
-                </button>
+    <button
+        type="submit"
+        class="primary-btn"
+        id="sendMessageBtn"
+    >
+        <span id="sendButtonText">Send Message</span>
+    </button>
 
-            </form>
+    <div
+        id="formStatus"
+        class="form-status"
+        aria-live="polite"
+    ></div>
+
+</form>
 
         </div>
 
@@ -694,15 +722,34 @@
             Let's build something amazing together!
         </p>
 
-        <div class="footer-links">
+        <div class="footer-social">
 
-            <a href="#">GitHub</a>
+    <a
+        href="https://github.com/kmsenthildeepak"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub"
+    >
+        <i class="fa-brands fa-github"></i>
+    </a>
 
-            <a href="#">LinkedIn</a>
+    <a
+        href="https://www.linkedin.com/in/deepak2318/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn"
+    >
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
 
-            <a href="#">Email</a>
+    <a
+        href="mailto:kmsenthildeepak@gmail.com"
+        aria-label="Email"
+    >
+        <i class="fa-solid fa-envelope"></i>
+    </a>
 
-        </div>
+</div>
 
         <p class="copyright">
 
