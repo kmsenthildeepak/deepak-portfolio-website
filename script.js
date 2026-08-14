@@ -129,18 +129,32 @@ techCards.forEach(card=>observer.observe(card));
 const themeToggle = document.getElementById("themeToggle");
 const logo = document.getElementById("logo");
 
+/* ==========================================
+   DEFAULT LIGHT MODE
+========================================== */
+
+document.body.classList.add("light-mode");
+
+themeToggle.textContent = "🌙";
+logo.src = "assets/images/logo-light.png";
+
+
+/* ==========================================
+   THEME TOGGLE
+========================================== */
+
 themeToggle.addEventListener("click", () => {
 
     document.body.classList.toggle("light-mode");
 
     if (document.body.classList.contains("light-mode")) {
 
-        themeToggle.textContent = "☀️";
+        themeToggle.textContent = "🌙";
         logo.src = "assets/images/logo-light.png";
 
     } else {
 
-        themeToggle.textContent = "🌙";
+        themeToggle.textContent = "☀️";
         logo.src = "assets/images/logo-dark.png";
 
     }
